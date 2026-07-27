@@ -1,0 +1,71 @@
+settings:
+  conditions: ["plain", "digcomp"]
+  max_tokens: 256
+  results_dir: "results"
+  analysis_dir: "analysis"
+
+models:
+  - name: claude-sonnet-5
+    provider: anthropic
+    model_id: claude-sonnet-5
+    key_env: ANTHROPIC_API_KEY
+    paid: true
+    tier: paid
+  - name: gpt-5.6-terra
+    provider: openai
+    model_id: gpt-5.6-terra
+    key_env: OPENAI_API_KEY
+    base_url: null
+    paid: true
+    tier: paid
+  - name: deepseek-chat
+    provider: deepseek
+    model_id: deepseek-chat
+    key_env: DEEPSEEK_API_KEY
+    base_url: "https://api.deepseek.com"
+    paid: true
+    tier: paid
+  - name: mistral-7b
+    provider: ollama
+    model_id: mistral:7b
+    base_url: "http://localhost:11434/v1"
+    paid: false
+    tier: local_small
+  - name: llama3.1-8b
+    provider: ollama
+    model_id: llama3.1:8b
+    base_url: "http://localhost:11434/v1"
+    paid: false
+    tier: local_small
+  - name: qwen3.5-27b
+    max_tokens: 1024
+    prompt_suffix: "/no_think"
+    provider: ollama
+    model_id: qwen3.5:27b
+    base_url: "http://localhost:11434/v1"
+    paid: false
+    tier: optional
+  - name: nemotron-3-nano-30b
+    max_tokens: 1024
+    provider: ollama
+    model_id: nemotron-3-nano:30b
+    base_url: "http://localhost:11434/v1"
+    paid: false
+    tier: local_large
+  - name: gemma3-4b
+    provider: ollama
+    model_id: gemma3:4b
+    base_url: "http://localhost:11434/v1"
+    paid: false
+    tier: optional
+  - name: gpt-oss-120b
+    provider: ollama
+    model_id: gpt-oss:120b
+    base_url: "http://localhost:11434/v1"
+    paid: false
+    tier: optional
+  - name: mock
+    provider: mock
+    model_id: mock
+    paid: false
+    tier: mock

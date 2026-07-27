@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+openpyxl
+pyyaml
+openai>=1.0
+anthropic>=0.30
+# optional, only needed for explanation-similarity metrics in analyze.py:
+rouge-score
+bert-score
