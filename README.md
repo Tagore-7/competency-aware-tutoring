@@ -3,8 +3,6 @@
 Code and anonymized data for the paper *Meeting Learners Where They Are:
 Competency-Aware LLM Tutoring for Digital Newcomers*.
 
-This repository is released for anonymous peer review. It contains the full
-experimental harness and the anonymized data used in the paper.
 
 ## What is here
 
